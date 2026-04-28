@@ -28,4 +28,6 @@ Existen 4 opciones de busqueda, aparecen al llamado del comando `facilito.sh -h`
 
 **4️⃣ Recoleccion de informacion de aplicaciones web** = se cambia la ip por la Url en el 2do parametro
 
+###Requisitos ⚠️
+Requiere que las herramientas **Whatweb** y **Nmap** esten instaladas previamente, en total cuenta con requisitos minimos, ya que solo automatiza el uso basico de estas OSINT.
 
