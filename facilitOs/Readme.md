@@ -1,6 +1,7 @@
-#FacilitOs
+# FacilitOs
+Herramienta creada con la intención de automatizar los escaneos de red, decubrimientos de host, puertos, serviciós, versiones y sistemas operativos, agilizando un poco las auditorias de paginas y nodos.
 
-###Instalacion📎
+### Instalacion📎
 
 Esta es una herramienta consistente y de fácil utilización que está preparada para obtener información valiosa sobre hosts, sistemas operativos, puertos y páginas web. facilitO está preparada para ejecutar un óptimo análisis.
 
@@ -12,7 +13,7 @@ Para empezar hay que descomprimirlo, pude ser en descargas o el escritorio, lo s
 Una vez ubicado, se tiene que usar el comando `sh facilitO.sh -h` para que la ayuda de la herramienta aparezca y resuelva todas tus dudas.
 
 
-###Uso🕵️
+### Uso🕵️
 
 La herramienta cuenta con una estructura de 2 parametros para rellenar despues de `facilito.sh`, el primera es la opcion de busqueda, la 2da es la dirreccion o ip. 
 
